@@ -66,7 +66,7 @@ with col1:
     st.image(logo, width=100)
 
 with col2:
-    st.title("🤖 AI Writing Assistant")
+    st.title(" AI Writing Assistant")
     st.caption("Powered by Google Gemini AI")
 
 
@@ -78,22 +78,22 @@ with st.sidebar:
     
     st.image("logo.png", width=90)
     
-    st.title("🤖 AI Assistant")
+    st.title(" AI Assistant")
 
     st.markdown("""
 ### Features
 
-✅ Grammar Correction
+ Grammar Correction
 
-✅ Professional Rewrite
+ Professional Rewrite
 
-✅ Friendly Rewrite
+ Friendly Rewrite
 
-✅ Email Generator
+ Email Generator
 
-✅ WhatsApp Generator
+ WhatsApp Generator
 
-✅ Text Summarizer
+ Text Summarizer
 """)
     st.markdown("---")
     st.info("Powered by Google Gemini AI")
@@ -133,7 +133,7 @@ mode = st.selectbox(
 col1, col2 = st.columns(2)
 
 with col1:
-    generate = st.button("🚀Start ")
+    generate = st.button("Start ")
 
 with col2:
     clear = st.button("🗑 Clear")
@@ -159,10 +159,10 @@ Return only the final text.
 """
 
         try:
-            with st.spinner("🤖 AI is thinking..."):
+            with st.spinner(" AI is thinking..."):
                 response = model.generate_content(prompt)
 
-            st.success("🎉 AI Generated Result")
+            st.success(" AI Generated Result")
             st.markdown("### 📄 Result")
             st.text_area(
     "📄 Result",
