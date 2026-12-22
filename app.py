@@ -137,8 +137,9 @@ with col1:
 
 with col2:
     clear = st.button("🗑 Clear")
-    if text.strip():
 
+if generate:
+    if text.strip():
         prompt = f"""
 You are an AI writing assistant.
 
@@ -185,10 +186,8 @@ Return only the final text.
             else:
                 st.error("❌ Something went wrong. Please try again.")
 
-            
-
     else:
         st.warning("Please enter some text.")
 
-        st.markdown("---")
-        st.caption(" Developed by Prem Prakash Mishra | Powered by Google Gemini AI")
+st.markdown("---")
+st.caption(" Developed by Prem Prakash Mishra | Powered by Google Gemini AI")
