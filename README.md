@@ -2,17 +2,17 @@ AI Writing Assistant
 
 An AI-powered writing assistant built using Python, Streamlit, and Google Gemini AI.
 
- Features
+Features
 
-1.Grammar Correction
-2.Professional Rewrite
-3.Friendly Rewrite
-4.Formal Email Generator
-5.WhatsApp Message Generator
-6.Text Summarizer
-7.Word Counter
-8.Character Counter
-9.Download Result
+- Grammar Correction
+- Professional Rewrite
+- Friendly Rewrite
+- Formal Email Generator
+- WhatsApp Message Generator
+- Text Summarizer
+- Word Counter
+- Character Counter
+- Download Result
 
  Tech Stack
 
